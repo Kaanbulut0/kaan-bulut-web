@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaan Bulut | Kişisel Web Sitesi</title>
+    <!-- Harici CSS dosyamızı bağlıyoruz -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Üst Menü (Navigasyon) -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Kaan<span>Bulut</span></a>
+            <nav aria-label="Ana Menü">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                    <li><a href="hakkimda.html">Hakkımda</a></li>
+                    <li><a href="calismalarim.html">Çalışmalarım & Hobilerim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Ana İçerik Alanı -->
+    <main>
+        <!-- Karşılama (Hero) Bölümü -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="badge">Bilgisayar Programcılığı Öğrencisi</span>
+                    <h1>Merhaba, ben <br><strong>Kaan Bulut</strong></h1>
+                    <p>
+                        İstanbul Kültür Üniversitesi Bilgisayar Programcılığı 1. sınıf öğrencisiyim. 
+                        Bodrum'dan İstanbul'a uzanan eğitim yolculuğumda, işletme ve satış tecrübemi 
+                        yazılım geliştirme tutkusuyla birleştirerek modern web teknolojileri üzerine çalışıyorum.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="hakkimda.html" class="btn btn-primary">Hikayemi Keşfet</a>
+                        <a href="calismalarim.html" class="btn btn-outline">Çalışmalarım</a>
+                    </div>
+                </div>
+
+                <figure class="hero-image">
+                    <!-- img klasörüne profil.jpg eklersen kendi fotoğrafın görünür -->
+                    <img src="img/profil.jpg" alt="Kaan Bulut Profil Fotoğrafı" onerror="this.src='https://placehold.co/400x400/0f2942/ffffff?text=Kaan+Bulut'">
+                    <figcaption>İstanbul Kültür Üniversitesi • 2026</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Kısa Özet Kartları Bölümü -->
+        <section class="highlights-section">
+            <div class="container">
+                <h2 class="section-title">Kısaca Ben</h2>
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>🎓 Eğitim</h3>
+                        <p>İstanbul Kültür Üniversitesi Bilgisayar Programcılığı 1. sınıf öğrencisi olarak HTML5, CSS3 ve algoritma temelleri üzerine yoğunlaşıyorum.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>💼 İş Tecrübesi</h3>
+                        <p>Aile şirketimizde ön muhasebe ve satış/pazarlama alanlarında aktif rol alarak iş süreçleri ve müşteri iletişimi konusunda deneyim kazandım.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>💻 Hedefim</h3>
+                        <p>Kullanıcı dostu, hızlı ve erişilebilir web arayüzleri geliştirerek yazılım dünyasında kendime sağlam bir yer edinmek.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Alt Bilgi -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Kaan Bulut. Tüm hakları saklıdır.</p>
+            <p class="footer-note">Web Programlama Dersi Kişisel Web Sitesi Projesi</p>
+        </div>
+    </footer>
